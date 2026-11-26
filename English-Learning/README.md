@@ -4,7 +4,7 @@
 
 PELS 由学习者与 Codex 共同维护，兼顾英语教师、学习分析师与项目维护者三个角色。核心循环是 **Assessment → Planning → Practice → Feedback → Review → Adaptation**。2026 年 12 月 CET-6 是阶段目标，系统将继续服务通用、学术和专业英语能力建设，不随考试结束而终止。
 
-当前已完成 **Phase 0** 和首次诊断 **Day 1（2026-11-03）**，正在等待另一个学习日的 Day 2。真实结果与恢复入口以 [STATE](STATE.md) 为准；完整初始报告与个性化详细计划尚未生成。Vocabulary、Grammar、Reading、Writing、Translation 为当前范围；Listening、Speaking 均为 `inactive`、`not assessed`，仅在学习者明确要求后开启。
+当前已完成 Phase 0 和两天初测。初测报告和首个个人计划见 [STATE](STATE.md)。Vocabulary、Grammar、Reading、Writing、Translation 为当前范围；Listening、Speaking 均为 `inactive`、`not assessed`，仅在学习者明确要求后开启。
 
 **主维护分支：main。** [PR #2](https://github.com/Kevin-NJU/ChatGPT_CodeX/pull/2) 已于 2026-11-03 经用户授权合并，main 包含系统、Day 1 原始记录及 Day 2 前复习清单；无需再为获取这些内容切换到初始化分支。沿用当前任务的现有检出，先检查本地与远端实际状态。
 
@@ -16,7 +16,7 @@ PELS 由学习者与 Codex 共同维护，兼顾英语教师、学习分析师�
 请接手 English-Learning/。先检查仓库状态，读取本项目 AGENTS.md、STATE.md、PROFILE.md、ROADMAP.md 和 LEARNING_PROTOCOL.md，再按状态恢复。保留原始回答，及时保存检查点；不要假定能访问历史聊天。
 ```
 
-首次启动指令为 **开始诊断 Day 1**；该阶段现已完成。先按用户意愿查看 [Day 2 前复习清单](reviews/day1-before-day2.md)，再在另一个学习日输入 **继续诊断 Day 2**。Codex 先确认当天时间及是否已自助复习；时间已给出则不重复询问。两阶段均完成并形成证据报告后，才生成正式个人计划。
+两天初测已经完成。继续学习时，从 [当前计划](progress/plan-000001.md) 恢复并确认当日预算。
 
 日常可使用“开始今天的学习”“暂停并保存”“继续上次任务”“今天只有 15 分钟”“复习到期内容”。这些是人工交互入口，不是已经安装的命令或自动提醒服务；没有运行中的 Codex 会话时，系统不会自行授课、统计或写文件。
 

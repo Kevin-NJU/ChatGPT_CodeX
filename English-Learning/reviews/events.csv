@@ -1,1 +1,3 @@
 review_event_id,review_id,session_id,reviewed_on,outcome,assistance,next_due_on,evidence_ref
+RVE-000001,REV-000001,SES-20261127-01,2026-11-27,hard,none,2026-11-28,sessions/2026/11/2026-11-27.md#ses-20261127-01-a001
+RVE-000002,REV-000007,SES-20261127-01,2026-11-27,again,none,2026-11-28,sessions/2026/11/2026-11-27.md#ses-20261127-01-a002
